@@ -333,6 +333,8 @@ setInterval(() => {
   });
 }, 1000 / 30);
 
-server.listen(3000, '0.0.0.0', () => {
-    console.log('Bunker Ball Server -> http://localhost:3000');
-  });
+const PORT = process.env.PORT || 3000;
+
+server.listen(PORT, '0.0.0.0', () => {
+  console.log(`Flaven Server running on port ${PORT}`);
+});
